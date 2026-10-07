@@ -1,9 +1,6 @@
-# MMFIC: Multi-Modal Forum Identity Correlation Framework 
 
-*Currently in Public Beta. See the Wiki for known issues and contribution guidelines.*
+# Welcome to the MMFIC (Multi-Modal Forum Identity Correlation) Wiki! 
 
-**MMFIC** (Multi-Modal Forum Identity Correlation) is a Open Source Intelligence (OSINT) framework designed to track, correlate, and unmask anonymous threat actors across heavily fortified Darkweb forums (.onion) and Clearnet platforms (like X/Twitter). 
+Because the Trowler data-acquisition subsystem operates in highly adversarial, anti-bot environments (the Darkweb, Tor, and rate-limited social networks), it naturally encounters extreme edge cases. 
 
-The framework is divided into two primary subsystems:
-1. **Trowler (Data Acquisition Engine):** A LLM-powered headless crawler built to bypass EndGame, DDoS-Guard, and strict login walls.
-2. **The Similarity Engine:** A Machine Learning pipeline that extracts stylistic, linguistic, and behavioral metadata from crawled posts to correlate user pseudonyms across different platforms.
+We are releasing this framework as a **Beta** alongside our academic research. Below is a list of known issues, architectural quirks, and areas where community contributions are highly welcome.
