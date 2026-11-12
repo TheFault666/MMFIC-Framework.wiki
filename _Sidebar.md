@@ -3,8 +3,8 @@
 ---
 #### Overview
 * [Wiki Home](Home)
-* [Architecture Overview](#1-architecture-overview)
-* [Repository Layout](Home#2-repository-layout)
+* [Architecture Overview](#1.-architecture-overview)
+* [Repository Layout](Home#2.-repository-layout)
 #### Setup & OPSEC
 * [Prerequisites & Install](Home#3-prerequisites--installation)
 * [Tor Verification](Home#verify-tor-routing-before-crawling)
