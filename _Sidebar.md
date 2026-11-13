@@ -23,12 +23,12 @@
 * [Self-Supervised Training](8.-Machine-Learning-&-Identity-Attribution-(`Model-`)#self-supervised-temporal-training-modeldata_preppy--modeltrainpy)
 * [Three-Way Decision Logic](8.-Machine-Learning-&-Identity-Attribution-(`Model-`)#canonical-three-way-decision-logic-modelthresholdspy)
 #### Reference & Support
-* [SQLite Schema & Artifacts](9.-database--generated-runtime-files)
+* [SQLite Schema & Artifacts](9.-database-&-generated-runtime-files)
 * [Dashboard REST API](10.-dashboard-rest-api-reference)
-* [Logging & Diagnostics](11.-logging-diagnostics--verification)
-* [Troubleshooting & Limits](12.-troubleshooting--known-limitations)
+* [Logging & Diagnostics](11.-logging-diagnostics-&-verification)
+* [Troubleshooting & Limits](12.-troubleshooting-&-known-limitations)
 * [Contributing (AGPLv3)](13.-contributing)
-* [Roadmap & Future Work](ROADMAP)
+* [Roadmap & Future Work](Roadmap-&-Future-Work)
 
 ---
 
