@@ -25,7 +25,7 @@
 #### Reference & Support
 * [SQLite Schema & Artifacts](9.-database-&-generated-runtime-files)
 * [Dashboard REST API](10.-dashboard-rest-api-reference)
-* [Logging & Diagnostics](11.-logging-diagnostics-&-verification)
+* [Logging & Diagnostics](11.-logging,-diagnostics-&-verification)
 * [Troubleshooting & Limits](12.-troubleshooting-&-known-limitations)
 * [Contributing (AGPLv3)](13.-contributing)
 * [Roadmap & Future Work](Roadmap-&-Future-Work)
