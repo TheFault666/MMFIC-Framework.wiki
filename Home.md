@@ -25,5 +25,6 @@ It consists of two integrated subsystems:
 - [11. Logging, Diagnostics & Verification](#11-logging-diagnostics--verification)
 - [12. Troubleshooting & Known Limitations](#12-troubleshooting--known-limitations)
 - [13. Contributing](#13-contributing)
+- [Roadmap & Future Work](#Roadmap-&-Future-Work)
 
 ---
