@@ -18,7 +18,7 @@ It consists of two integrated subsystems:
 - [4. Configuration & OPSEC Guardrails](4.-configuration-&-opsec-guardrails)
 - [5. Using the CLI (`main.py`)](5.-Using-the-CLI-(`main.py`))
 - [6. Using the Web Dashboard (`dashboard.py`)](6.-Using-the-Web-Dashboard-(`dashboard.py`))
-- [7. Crawling, HITL CAPTCHA & Parsing Pipeline](7.-crawling-hitl-captcha-&-parsing-pipeline)
+- [7. Crawling, HITL CAPTCHA & Parsing Pipeline](7.-crawling,-hitl-captcha-&-parsing-pipeline)
 - [8. Machine Learning & Identity Attribution (`Model/`)](8.-machine-learning-&-identity-attribution-model)
 - [9. Database & Generated Runtime Files](9.-database-&-generated-runtime-files)
 - [10. Dashboard REST API Reference](10.-dashboard-rest-api-reference)
