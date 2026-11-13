@@ -12,7 +12,7 @@ It consists of two integrated subsystems:
 
 ## Table of Contents
 
-- [1. Architecture Overview](#1.-architecture-overview)
+- [1. Architecture Overview](1.-architecture-overview)
 - [2. Repository Layout](#2-repository-layout)
 - [3. Prerequisites & Installation](#3-prerequisites--installation)
 - [4. Configuration & OPSEC Guardrails](#4-configuration--opsec-guardrails)
