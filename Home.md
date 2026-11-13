@@ -16,7 +16,7 @@ It consists of two integrated subsystems:
 - [2. Repository Layout](2.-repository-layout)
 - [3. Prerequisites & Installation](3.-prerequisites-&-installation)
 - [4. Configuration & OPSEC Guardrails](4.-configuration-&-opsec-guardrails)
-- [5. Using the CLI (`main.py`)](5.-using-the-cli-mainpy)
+- [5. Using the CLI (`main.py`)](5.-Using-the-CLI-(`main.py`))
 - [6. Using the Web Dashboard (`dashboard.py`)](6.-using-the-web-dashboard-dashboardpy)
 - [7. Crawling, HITL CAPTCHA & Parsing Pipeline](7.-crawling-hitl-captcha-&-parsing-pipeline)
 - [8. Machine Learning & Identity Attribution (`Model/`)](8.-machine-learning-&-identity-attribution-model)
